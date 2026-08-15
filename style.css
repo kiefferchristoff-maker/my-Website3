@@ -1,0 +1,35 @@
+body{
+    background-color:antiquewhite;
+}
+
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 86px;
+    position: relative;
+    left: 559px;
+    top: 75px;
+}
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    position: relative;
+    left: 450px;
+    top: 20px;
+}
+
+a{
+    position: relative;
+    top: -100px;
+}
+
+.heading2{
+    position: relative;
+    top: -230px;
+    left: 1px;
+    font-size: 20px;
+    background-color: rgb(7, 252, 211);
+    width: 220px;
+    height: 30px;
+    outline: 2px solid blue;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
